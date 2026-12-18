@@ -20,19 +20,6 @@
       "Read(./.env.*)"
     ]
   },
-  "hooks": {
-    "SessionStart": [
-      {
-        "matcher": "compact",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "sh \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/compact-reload.sh || true"
-          }
-        ]
-      }
-    ]
-  },
   "extraKnownMarketplaces": {
     "mashbill": {
       "source": {
